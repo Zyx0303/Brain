@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(python run_demo.py --mock)",
+      "Bash(timeout 5 python run_demo.py --interactive --mock)",
+      "Bash(python *)",
+      "Bash(nvidia-smi)",
+      "Bash(nvidia-smi *)",
+      "Bash(claude --resume)"
+    ]
+  }
+}
